@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**Otavio-Dev12/Otavio-Dev12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá! Eu sou o Otávio 👋
 
-Here are some ideas to get you started:
+### Estudante de Engenharia de Software | Foco em Backend Java
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mim
+
+Sou estudante de Engenharia de Software e tenho foco em desenvolvimento Backend com Java. Gosto de aprender na prática, desenvolver projetos e fortalecer minha base em programação.
+
+Atualmente, estou estudando Java, estruturas de dados e algoritmos.
+
+## Tecnologias e ferramentas
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" alt="Java"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" alt="GitHub"/>
+</p>
+
+## Contato
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/otavio-fonseca-a74812389/" target="_blank">
+    LinkedIn
+  </a>
+  <br/>
+  <a href="https://github.com/Otavio-Dev12" target="_blank">
+    GitHub
+  </a>
+</p>
